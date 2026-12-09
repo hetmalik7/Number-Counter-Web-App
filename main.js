@@ -8,16 +8,29 @@ const reset_btn = document.getElementById("reset")
 function increase_score() {
   score += 1
   counter.textContent = score
+  updateDisplayStyle()
 }
 
 function decrease_score() {
-  score -= 1
+  if (score > 0) {
+    score -= 1
   counter.textContent = score
+  updateDisplayStyle()
+  }
 }
 
 function reset() {
   score = 0
   counter.textContent = score
+  updateDisplayStyle()
+}
+
+function updateDisplayStyle() {
+  if (score > 0) {
+    counter.style.color = "green"
+  } else {
+    counter.style.color = "black"
+  }
 }
 
 increase_btn.addEventListener("click", increase_score) 
