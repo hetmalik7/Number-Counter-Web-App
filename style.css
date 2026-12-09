@@ -1,0 +1,15 @@
+h1 {
+  font-size: 50px;
+}
+
+.counter {
+  font-size: 50px;
+  text-align: center;
+}
+
+.button_container {
+  display: flex;
+  justify-content: center;
+  font-size: 50px;
+  gap: 12px;
+}
